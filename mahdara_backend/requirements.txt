@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-jose
+passlib
+python-dotenv
+cx_Oracle
+pydantic
+python-multipart
+bcrypt
+oracledb
